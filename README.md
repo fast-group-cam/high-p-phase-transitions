@@ -1,6 +1,6 @@
 # From molecular to atomic superionic water under extreme confinement and pressure
 
-This repository contains input files, scripts, structures and the machine-learning potential used to generate the data reported in `arXiv:paper`.
+This repository contains input files, scripts, structures and the machine-learning potential used to generate the data reported in `arXiv:2611.41780`.
 
 The calculations combine random structure searches, machine-learning-potential molecular dynamics, single-point DFT energy computations and band-structure calculations of confined-water phases under pressure.
 
