@@ -1,0 +1,7 @@
+# a-Rh-BI (implicit), PBE band gap (eV) for the FHI-aims species defaults light/intermediate/tight, 30x30x1 k-mesh
+# (last "ESTIMATED overall HOMO-LUMO gap" of each converged run)
+pressure_GPa,light_eV,intermediate_eV,tight_eV
+250,4.16812797,2.68956578,2.39260432
+300,3.71416279,2.33280739,2.08898099
+400,2.45938129,1.26741037,1.07832092
+500,1.18445481,0.00000000,0.00000000

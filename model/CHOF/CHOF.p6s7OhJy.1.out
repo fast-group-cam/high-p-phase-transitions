@@ -1,0 +1,9 @@
+
+ training:  training RMSE/MAE:              19.19    11.78 meV Spearman : 0.99974 Max :     251.27 meV for CHOF-1333267-8396-1-hFORlGc
+          ( training RMSE/MAE:              0.845    0.534 eV  Spearman : 0.99943 Max :       9.55  eV for CHOF-1333267-8396-1-hFORlGc )
+
+ validation:validation RMSE/MAE:            34.59    19.68 meV Spearman : 0.99957 Max :     329.36 meV for CHOF-866845-7696-1
+          ( validation RMSE/MAE:            1.706    0.931 eV  Spearman : 0.99899 Max :      16.14  eV for CHOF-866845-7696-1 )
+
+ testing:   testing RMSE/MAE:               34.96    19.40 meV Spearman : 0.99961 Max :     275.85 meV for CHOF-1163766-7455-3
+          ( testing RMSE/MAE:               1.697    0.915 eV  Spearman : 0.99894 Max :      15.17  eV for CHOF-1163766-7455-3 )

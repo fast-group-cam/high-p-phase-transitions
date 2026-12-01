@@ -1,0 +1,25 @@
+{
+  "_comment": "MACE harmonic phonons (phonopy) at 500 GPa, T = 0 K. a-Ch-BI was called HxR in the phonon runs. zpe_eV_per_H2O: zero-point energy from the phonon run (sum over modes), as quoted in the SI.",
+  "a-Ch-BI": {
+    "phonopy_setup": "4x4x1 supercell, 35x35x1 q-mesh",
+    "source_run": "a_HxR_500GPa__mace_phonons_shove_v44_split_PHONOPY",
+    "broadening_meV": 1.5,
+    "n_qpoints": 1225,
+    "n_modes_total": 132300,
+    "n_modes_unstable": 2,
+    "n_modes_used": 132298,
+    "integral_total_modes_per_cell": 107.99809063116169,
+    "zpe_eV_per_H2O": 1.057
+  },
+  "a-Rh-BI": {
+    "phonopy_setup": "3x4x1 supercell, 10x10x1 q-mesh",
+    "source_run": "a_Rh_500GPa__mace_phonons_shove_v666_split_PHONOPY",
+    "broadening_meV": 2.0,
+    "n_qpoints": 100,
+    "n_modes_total": 3600,
+    "n_modes_unstable": 0,
+    "n_modes_used": 3600,
+    "integral_total_modes_per_cell": 36.00000000000001,
+    "zpe_eV_per_H2O": 1.081
+  }
+}

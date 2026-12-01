@@ -1,0 +1,175 @@
+{
+  "_comment": [
+    "Source for Fig. 1 (phase sequence).",
+    "Read by render_atomistic.tcl and render_schematic.tcl (VMD) and by make_fig1.py.",
+    "Lengths are in Angstrom, angles in degrees. Structure paths are relative to this folder (see README.md for the structures).",
+    "rotation_deg rotates the structure in the xy-plane before rendering (same for both halves).",
+    "centre_offset shifts the rendered window relative to the O centroid of the unit cell.",
+    "atomistic.hbond_same_layer / schematic.same_layer_only: draw H-bonds / O-H-O bridges only within one sheet.",
+    "atomistic.side_depth: thickness (A) of the slab shown in the side view (0 = whole patch); H atoms follow their nearest O."
+ ],
+  "atomistic": {
+    "px_per_ang": 160,
+    "top_window": [9.25, 11.65],
+    "side_window_height": 3.85,
+    "margin": 0.7,
+    "bond_margin": 2.0,
+    "oh_radius": 0.12,
+    "hbond": {
+      "radius": 0.035,
+      "dash": 0.12,
+      "gap": 0.08
+    }
+  },
+  "schematic": {
+    "px_per_ang": 100,
+    "bond_radius": 0.2,
+    "joint_radius": 0.22
+  },
+  "phases": [
+    {
+      "name": "f-Sq",
+      "structure": "structures/f-Sq.xyz",
+      "pressure_range": "10 bar – 5 GPa",
+      "frame_color": "#4a5bc4",
+      "group": "molecular",
+      "rotation_deg": 0.0,
+      "centre_offset": [0.0, 0.0],
+      "bilayer": false,
+      "atomistic": {
+        "oh_cutoff": 1.2,
+        "oh_molecular": true,
+        "hbond_cutoff": 2.1,
+        "side_view": "along_y",
+        "side_depth": 0.0
+      },
+      "schematic": {
+        "mode": "oo",
+        "oo_xy_cutoff": 3.2,
+        "oo_z_cutoff": 0.15,
+        "zoom": 1.6,
+        "colors": [[0.255, 0.412, 0.882], [0.255, 0.412, 0.882]]
+      }
+    },
+    {
+      "name": "f-Rh",
+      "structure": "structures/f-Rh.xyz",
+      "pressure_range": "10 bar – 25 GPa",
+      "frame_color": "#6b2c8a",
+      "group": "molecular",
+      "rotation_deg": 90.0,
+      "centre_offset": [0.0, 0.0],
+      "bilayer": false,
+      "atomistic": {
+        "oh_cutoff": 1.2,
+        "oh_molecular": true,
+        "hbond_cutoff": 2.0,
+        "side_view": "along_y",
+        "side_depth": 0.0
+      },
+      "schematic": {
+        "mode": "oo",
+        "oo_xy_cutoff": 3.0,
+        "oo_z_cutoff": 0.15,
+        "zoom": 1.6,
+        "colors": [[0.502, 0.0, 0.502], [0.502, 0.0, 0.502]]
+      }
+    },
+    {
+      "name": "b-ZZ-qBI",
+      "structure": "structures/b-ZZ-qBI.xyz",
+      "pressure_range": "25 – 100 GPa",
+      "frame_color": "#2e6b34",
+      "group": "molecular",
+      "rotation_deg": 0.0,
+      "centre_offset": [0.0, 0.0],
+      "bilayer": true,
+      "atomistic": {
+        "oh_cutoff": 1.2,
+        "oh_molecular": true,
+        "hbond_cutoff": 2.0,
+        "hbond_same_layer": true,
+        "side_view": "along_x",
+        "side_depth": 0.0
+      },
+      "schematic": {
+        "mode": "bridge",
+        "bridge_cutoff": 1.6,
+        "same_layer_only": true,
+        "zoom": 1.6,
+        "colors": [[0.1, 0.35, 0.1], [0.7, 1.0, 0.7]]
+      }
+    },
+    {
+      "name": "c-fSq-BI",
+      "structure": "structures/c-fSq-BI.xyz",
+      "pressure_range": "100 – 225 GPa",
+      "frame_color": "#daa41f",
+      "group": "molecular",
+      "rotation_deg": 0.0,
+      "centre_offset": [0.0, 0.0],
+      "bilayer": true,
+      "atomistic": {
+        "oh_cutoff": 1.2,
+        "oh_molecular": true,
+        "hbond_cutoff": 1.85,
+        "hbond_same_layer": true,
+        "side_view": "along_y",
+        "side_depth": 2.3
+      },
+      "schematic": {
+        "mode": "oo",
+        "oo_xy_cutoff": 2.6,
+        "oo_z_cutoff": 0.5,
+        "zoom": 1.6,
+        "colors": [[0.55, 0.36, 0.02], [1.0, 0.82, 0.3]]
+      }
+    },
+    {
+      "name": "a-Rh-BI",
+      "structure": "structures/a-Rh-BI.xyz",
+      "pressure_range": "225 – 525 GPa",
+      "frame_color": "#008a8a",
+      "group": "atomic",
+      "rotation_deg": 90.0,
+      "centre_offset": [0.0, 0.0],
+      "bilayer": true,
+      "atomistic": {
+        "oh_cutoff": 1.29,
+        "oh_molecular": false,
+        "hbond_cutoff": 0.0,
+        "side_view": "along_y",
+        "side_depth": 0.0
+      },
+      "schematic": {
+        "mode": "bridge",
+        "bridge_cutoff": 1.3,
+        "zoom": 1.6,
+        "colors": [[0.0, 0.35, 0.4], [0.45, 0.95, 1.0]]
+      }
+    },
+    {
+      "name": "a-Ch-BI",
+      "structure": "structures/a-Ch-BI.xyz",
+      "pressure_range": "≥ 525 GPa",
+      "frame_color": "#808000",
+      "group": "atomic",
+      "rotation_deg": 90.0,
+      "centre_offset": [0.0, 0.0],
+      "bilayer": true,
+      "atomistic": {
+        "oh_cutoff": 1.29,
+        "oh_molecular": false,
+        "hbond_cutoff": 0.0,
+        "side_view": "along_y",
+        "side_depth": 0.0
+      },
+      "schematic": {
+        "mode": "bridge",
+        "bridge_cutoff": 1.3,
+        "zoom": 1.6,
+        "colors": [[0.35, 0.35, 0.02], [0.9, 0.9, 0.35]]
+      }
+    }
+ ]
+}

@@ -1,0 +1,171 @@
+lattice_vector     4.0305086500     0.0000000000     0.0000000000
+lattice_vector     2.0152543300     3.4905228800     0.0000000000
+lattice_vector     0.0000000000     0.0000000000    25.8858447400
+atom               0.0000000000     0.0000000000     0.2056810300 C
+  constrain_relaxation .true.
+atom               1.0076271600     1.7452614400     0.2056810300 C
+  constrain_relaxation .true.
+atom               2.0152543300     0.0000000000     0.2056810300 C
+  constrain_relaxation .true.
+atom               3.0228814900     1.7452614400     0.2056810300 C
+  constrain_relaxation .true.
+atom               0.0000000000     0.0000000000     1.4397672300 C
+  constrain_relaxation .true.
+atom               2.0152543300     0.0000000000     1.4397672300 C
+  constrain_relaxation .true.
+atom               1.0076271600     1.7452614400     1.4397672300 C
+  constrain_relaxation .true.
+atom               3.0228814900     1.7452614400     1.4397672300 C
+  constrain_relaxation .true.
+atom               2.0152543300     1.1635076300     1.8511293000 C
+  constrain_relaxation .true.
+atom               4.0305086500     1.1635076300     1.8511293000 C
+  constrain_relaxation .true.
+atom               3.0228814900     2.9087690700     1.8511293000 C
+  constrain_relaxation .true.
+atom               5.0381358200     2.9087690700     1.8511293000 C
+  constrain_relaxation .true.
+atom               4.0305086500     1.1635076300     3.0852155000 C
+  constrain_relaxation .true.
+atom               2.0152543300     1.1635076300     3.0852155000 C
+  constrain_relaxation .true.
+atom               3.0228814900     2.9087690700     3.0852155000 C
+  constrain_relaxation .true.
+atom               5.0381358200     2.9087690700     3.0852155000 C
+  constrain_relaxation .true.
+atom               3.0228814900     0.5817538100     3.4965775700 C
+  constrain_relaxation .true.
+atom               2.0152543300     2.3270152600     3.4965775700 C
+  constrain_relaxation .true.
+atom               4.0305086500     2.3270152600     3.4965775700 C
+  constrain_relaxation .true.
+atom               1.0076271600     0.5817538100     3.4965775700 C
+  constrain_relaxation .true.
+atom               3.0228814900     0.5817538100     4.7306637700 C
+  constrain_relaxation .true.
+atom               1.0076271600     0.5817538100     4.7306637700 C
+  constrain_relaxation .true.
+atom               2.0152543300     2.3270152600     4.7306637700 C
+  constrain_relaxation .true.
+atom               4.0305086500     2.3270152600     4.7306637700 C
+  constrain_relaxation .true.
+atom               3.0228814900     1.7452614400     5.1420258300 C
+  constrain_relaxation .true.
+atom               2.0152543300    -0.0000000000     5.1420258300 C
+  constrain_relaxation .true.
+atom               0.0000000000     0.0000000000     5.1420258300 C
+  constrain_relaxation .true.
+atom               1.0076271600     1.7452614400     5.1420258300 C
+  constrain_relaxation .true.
+atom               2.0152543300    -0.0000000000     6.3761120400 C
+  constrain_relaxation .true.
+atom               1.0076271600     1.7452614400     6.3761120400 C
+  constrain_relaxation .true.
+atom               3.0228814900     1.7452614400     6.3761120400 C
+  constrain_relaxation .true.
+atom               0.0000000000     0.0000000000     6.3761120400 C
+  constrain_relaxation .true.
+atom               4.0305086500     1.1635076300     6.7874741000 C
+  constrain_relaxation .true.
+atom               2.0152543300     1.1635076300     6.7874741000 C
+  constrain_relaxation .true.
+atom               5.0381358200     2.9087690700     6.7874741000 C
+  constrain_relaxation .true.
+atom               3.0228814900     2.9087690700     6.7874741000 C
+  constrain_relaxation .true.
+atom               4.0305086500     1.1635076300     8.0215603000 C
+atom               5.0381358200     2.9087690700     8.0215603000 C
+atom               3.0228814900     2.9087690700     8.0215603000 C
+atom               2.0152543300     1.1635076300     8.0215603000 C
+atom               1.0076271600     0.5817538100     8.4329223700 C
+atom               3.0228814900     0.5817538100     8.4329223700 C
+atom               2.0152543300     2.3270152600     8.4329223700 C
+atom               4.0305086500     2.3270152600     8.4329223700 C
+atom               1.0076271600     0.5817538100     9.7929223700 F
+atom               3.0228814900     0.5817538100     9.7929223700 F
+atom               2.0152543300     2.3270152600     9.7929223700 F
+atom               4.0305086500     2.3270152600     9.7929223700 F
+atom               0.0000000000     0.0000000000    16.0929223700 F
+atom               2.0152543300     0.0000000000    16.0929223700 F
+atom               1.0076271600     1.7452614400    16.0929223700 F
+atom               3.0228814900     1.7452614400    16.0929223700 F
+atom               0.0000000000     0.0000000000    17.4529223700 C
+atom               2.0152543300     0.0000000000    17.4529223700 C
+atom               1.0076271600     1.7452614400    17.4529223700 C
+atom               3.0228814900     1.7452614400    17.4529223700 C
+atom               2.0152543300     1.1635076300    17.8642844400 C
+atom               4.0305086500     1.1635076300    17.8642844400 C
+atom               3.0228814900     2.9087690700    17.8642844400 C
+atom               5.0381358200     2.9087690700    17.8642844400 C
+atom               2.0152543300     1.1635076300    19.0983706400 C
+  constrain_relaxation .true.
+atom               4.0305086500     1.1635076300    19.0983706400 C
+  constrain_relaxation .true.
+atom               5.0381358200     2.9087690700    19.0983706400 C
+  constrain_relaxation .true.
+atom               3.0228814900     2.9087690700    19.0983706400 C
+  constrain_relaxation .true.
+atom               1.0076271600     0.5817538100    19.5097327000 C
+  constrain_relaxation .true.
+atom               3.0228814900     0.5817538100    19.5097327000 C
+  constrain_relaxation .true.
+atom               2.0152543300     2.3270152600    19.5097327000 C
+  constrain_relaxation .true.
+atom               4.0305086500     2.3270152600    19.5097327000 C
+  constrain_relaxation .true.
+atom               1.0076271600     0.5817538100    20.7438189000 C
+  constrain_relaxation .true.
+atom               3.0228814900     0.5817538100    20.7438189000 C
+  constrain_relaxation .true.
+atom               2.0152543300     2.3270152600    20.7438189000 C
+  constrain_relaxation .true.
+atom               4.0305086500     2.3270152600    20.7438189000 C
+  constrain_relaxation .true.
+atom               0.0000000000     0.0000000000    21.1551809700 C
+  constrain_relaxation .true.
+atom               2.0152543300     0.0000000000    21.1551809700 C
+  constrain_relaxation .true.
+atom               3.0228814900     1.7452614400    21.1551809700 C
+  constrain_relaxation .true.
+atom               1.0076271600     1.7452614400    21.1551809700 C
+  constrain_relaxation .true.
+atom               2.0152543300     0.0000000000    22.3892671700 C
+  constrain_relaxation .true.
+atom               0.0000000000     0.0000000000    22.3892671700 C
+  constrain_relaxation .true.
+atom               1.0076271600     1.7452614400    22.3892671700 C
+  constrain_relaxation .true.
+atom               3.0228814900     1.7452614400    22.3892671700 C
+  constrain_relaxation .true.
+atom               2.0152543300     1.1635076300    22.8006292400 C
+  constrain_relaxation .true.
+atom               4.0305086500     1.1635076300    22.8006292400 C
+  constrain_relaxation .true.
+atom               3.0228814900     2.9087690700    22.8006292400 C
+  constrain_relaxation .true.
+atom               5.0381358200     2.9087690700    22.8006292400 C
+  constrain_relaxation .true.
+atom               2.0152543300     1.1635076300    24.0347154400 C
+  constrain_relaxation .true.
+atom               4.0305086500     1.1635076300    24.0347154400 C
+  constrain_relaxation .true.
+atom               3.0228814900     2.9087690700    24.0347154400 C
+  constrain_relaxation .true.
+atom               5.0381358200     2.9087690700    24.0347154400 C
+  constrain_relaxation .true.
+atom               1.0076271600     0.5817538100    24.4460775000 C
+  constrain_relaxation .true.
+atom               3.0228814900     0.5817538100    24.4460775000 C
+  constrain_relaxation .true.
+atom               2.0152543300     2.3270152600    24.4460775000 C
+  constrain_relaxation .true.
+atom               4.0305086500     2.3270152600    24.4460775000 C
+  constrain_relaxation .true.
+atom               1.0076271600     0.5817538100    25.6801637100 C
+  constrain_relaxation .true.
+atom               3.0228814900     0.5817538100    25.6801637100 C
+  constrain_relaxation .true.
+atom               2.0152543300     2.3270152600    25.6801637100 C
+  constrain_relaxation .true.
+atom               4.0305086500     2.3270152600    25.6801637100 C
+  constrain_relaxation .true.

@@ -1,0 +1,31 @@
+#!/bin/bash
+
+srun python /home/igd27/mace/mace/cli/run_train.py \
+    --checkpoints_dir="../checkpoints" \
+    --results_dir="../log" \
+    --log_dir="../log" \
+    --model_dir="../models" \
+    --name="h2o_mace.model" \
+    --train_file="input.extxyz" \
+    --test_file="test_data.extxyz" \
+    --valid_fraction=0.05 \
+    --config_type_weights='{"Default":1.0}' \
+    --model="MACE" \
+    --hidden_irreps='128x0e' \
+    --r_max=6.0 \
+    --max_L=0 \
+    --batch_size=5 \
+    --num_workers=8 \
+    --max_num_epochs=200 \
+    --swa \
+    --energy_key=REF_energy \
+    --forces_key=REF_forces \
+    --start_swa=150 \
+    --amsgrad \
+    --ema \
+    --ema_decay=0.99 \
+    --restart_latest \
+    --device=cuda \
+    --E0s='{1:-13.666184, 8:-432.104117}' \
+    --error_table='PerAtomRMSE' \
+    --distributed \
