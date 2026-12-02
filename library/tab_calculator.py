@@ -150,7 +150,7 @@ class ConfiningPotentialTabulatedCalculator(Calculator):
         # Forces from both walls
         self.results["forces"] = F1 - F2
 
-        # Stress disabled (matches your request)
+        # Stress disabled
         stress = np.zeros((3, 3))
         self.results["stress"] = full_3x3_to_voigt_6_stress(stress * 0.0)
 
