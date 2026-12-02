@@ -62,7 +62,7 @@ atoms.calc = SumCalculator([mace_calc, wall_calc_O, wall_calc_H])
 ecf = UnitCellFilter(atoms, mask=[1, 1, 0, 0, 0, 1], scalar_pressure=pressure*to_eV_per_A3)
 optimizer = BFGSLineSearch(ecf) 
 
-FMAX_ABORT = 750.0  # eV/Å – your explosion threshold
+FMAX_ABORT = 750.0  # eV/Å – explosion threshold
 TIME_LIMIT = 900
 STEP_LIMIT = 15
 
